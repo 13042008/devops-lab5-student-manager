@@ -16,7 +16,9 @@ def main():
         Student("SV003", "Le Van C", 19, "K21"),
     ]
 
-    # Hiển thị danh sách
+    # Thêm sinh viên mới
+    students = add_student(students, "SV004", "Pham Thi D", 22, "K19")
+
     for student in students:
         print(f"  {student}")
     print(f"\nTotal: {len(students)} students")
@@ -28,6 +30,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 def search_student(students: list, keyword: str) -> list:
     """Tìm kiếm sinh viên theo tên hoặc mã.
 
